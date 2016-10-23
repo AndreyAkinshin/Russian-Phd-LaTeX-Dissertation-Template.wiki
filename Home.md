@@ -6,4 +6,4 @@
 
 [[Оформление библиографии|Bibliography]]
 
-[[Tips&Tricks|Tips&Tricks]]
+[[Tips & Tricks|Tips & Tricks]]
