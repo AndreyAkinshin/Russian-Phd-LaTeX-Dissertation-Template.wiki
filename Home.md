@@ -5,3 +5,5 @@
 [[Как писать диссертацию на GitHub?|GitHub]]
 
 [[Оформление библиографии|Bibliography]]
+
+[[Tips&Tricks|Tips&Tricks]]
