@@ -6,6 +6,6 @@
 
 [[Оформление библиографии|Bibliography]]
 
-[[Tips & Tricks|Tips & Tricks]]
+[[Tips & Tricks|https://github.com/AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template/wiki/Tips-&-Tricks]]
 
 [[Доработки для отдельных учёных (диссертационных) советов|Customization]]
