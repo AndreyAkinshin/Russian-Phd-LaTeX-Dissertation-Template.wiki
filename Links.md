@@ -58,6 +58,10 @@
 * [Шаблон выпускной работы на Мехмате ЮФУ](https://github.com/MMCS-SFEDU/mmcs_sfedu_thesis)
 * [LaTeX template for Technische Universität München theses](https://github.com/fwalch/tum-thesis-latex)
 * A [LaTeX / XeLaTeX / LuaLaTeX PhD thesis template](https://github.com/kks32/phd-thesis-template) for Cambridge University Engineering Department.
+* [LaTeX-шаблон для русской кандидатской диссертации](https://github.com/Olenand/ITMO-Phd-LaTeX-Dissertation-Template), адаптированный к требованиям диссертационных советов Университета ИТМО.
+* [Шаблон диссертации](https://github.com/kanner/phdtex), более или менее соответствующий требованиям российского ГОСТ Р 7.0.11-2011 (текст диссертации, автореферат).
+* [Template for writing a PhD thesis in Markdown](https://github.com/tompollard/phd_thesis_markdown).
+* [A template for creating a PhD thesis in markdown + pandoc](https://github.com/chiakaivalya/thesis-markdown-pandoc).
 
 ##Подборка ссылок про важность применения систем контроля версий
 * [Why Use a Version Control System?](http://www.git-tower.com/learn/git/ebook/mac/basics/why-use-version-control)
@@ -70,3 +74,4 @@
 * [ГОСТ 8.417-2002](http://hoster.bmstu.ru/~ms/normocontrol/gosts/8.417-2002.pdf) «Государственная система обеспечения единства измерений. Единицы величин». Особенно полезен раздел 8.
 * [Иллюстрированная инструкция по пользованию Github](http://blog.harrix.org/?p=933) на примере другого проекта с tex-файлами.
 * А. В. Костырка [Краткий курс благородного набора](http://www.dropbox.com/s/x4hajy4pkw3wdql/wholesome-typesetting.pdf?dl=1&pv=1) (руководство по употреблению знаков препинания и служебных элементов текста в соответствии с ГОСТом и типографскими правилами)
+* Описание [минимального примера для задания вопроса](https://dxdy.ru/post1315772.html#p1315772), связанного с LaTeX.
