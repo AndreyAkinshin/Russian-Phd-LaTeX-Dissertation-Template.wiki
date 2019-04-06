@@ -1,25 +1,11 @@
-## LaTeX
+# LaTeX
 * [LaTeX](http://www.latex-project.org/)
 * [TeXLive](http://www.tug.org/texlive/index.html)
 * [MiKTeX](http://www.miktex.org/)
 * [TeX в ЯрГУ](http://www.tex.uniyar.ac.ru/soft.html)
 * [Документы и презентации в LaTeX](http://www.coursera.org/learn/latex) —
 онлайн курс обучения основам LaTeX на русском языке на платформе Coursera.
-
-# Аспирантура и защита
-* [Я аспирант — сайт для аспирантов](http://yaaspirant.ru/)
-* [Положение о присуждении ученых степеней](http://www.consultant.ru/document/cons_doc_LAW_152458/) (с сайта
-КонсультантПлюс)
-* [Положение о присуждении ученых степеней лицам, использующим в своих работах
-сведения, составляющие государственную тайну ](http://www.consultant.ru/document/cons_doc_LAW_176836/) (с сайта
-КонсультантПлюс)
-* [Положение о совете по защите диссертаций на соискание ученой степени
-кандидата наук, на соискание ученой степени доктора наук](http://www.consultant.ru/document/cons_doc_LAW_284549/) (с сайта
-КонсультантПлюс)
-* [russian-post-C5-addr](https://github.com/nvoronchev/russian-post-C5-addr) — Стилевой файл, позволяющий оформить конверты формата
-C5 приближенно к отечественным
-стандартам
-
+* [FAQ по LaTeX](http://blog.harrix.org/article/669).
 ## Литература
 * [LaTeX vs. MiKTeX: The levels of TeX](http://www.tug.org/levels.html)
 * [Не очень краткое введение в LaTeX
@@ -35,7 +21,21 @@ make?](http://tex.stackexchange.com/questions/139873/what-are-the-most-common-mi
 * [Are \\( and \\) preferable to dollar signs for math
 mode?](http://tex.stackexchange.com/q/510)
 
-## Редакторы
+# Аспирантура и защита
+* [Я аспирант — сайт для аспирантов](http://yaaspirant.ru/)
+* [Положение о присуждении ученых степеней](http://www.consultant.ru/document/cons_doc_LAW_152458/) (с сайта
+КонсультантПлюс)
+* [Положение о присуждении ученых степеней лицам, использующим в своих работах
+сведения, составляющие государственную тайну ](http://www.consultant.ru/document/cons_doc_LAW_176836/) (с сайта
+КонсультантПлюс)
+* [Положение о совете по защите диссертаций на соискание ученой степени
+кандидата наук, на соискание ученой степени доктора наук](http://www.consultant.ru/document/cons_doc_LAW_284549/) (с сайта
+КонсультантПлюс)
+* [russian-post-C5-addr](https://github.com/nvoronchev/russian-post-C5-addr) — Стилевой файл, позволяющий оформить конверты формата
+C5 приближенно к отечественным
+стандартам
+
+# Редакторы
 * [TeXstudio](http://texstudio.sourceforge.net/)
 * [Русский словарь для
 TeXstudio](http://extensions.openoffice.org/en/project/dict_ru_RU_yo) —
@@ -43,7 +43,7 @@ TeXstudio](http://extensions.openoffice.org/en/project/dict_ru_RU_yo) —
 TeXstudio в закладке «General», пункт «Spelling Dictionary Directories», далее
 выберите ниже язык по умолчанию «russian_english».
 
-## Утилиты
+# Утилиты
 * [Утилита make](http://gnuwin32.sourceforge.net/packages/make.htm) для Windows
 (выполняет команды из файлов Makefile)
 * [Online-конвертер latex->rtf](http://www.sciweavers.org/convert-latex-to-rtf)
@@ -61,7 +61,7 @@ eps->pdf](http://www.ctan.org/tex-archive/support/epstopdf/?action=/tex-archive/
 * [Конвертер OpenOffice->latex](http://writer2latex.sourceforge.net/)
 * [Pandoc, конвертер множества форматов](http://pandoc.org/releases.html)
 
-## Библиография
+# Библиография
 * [Цитирование в диссертации: рекомендации по
 оформлению](http://www.dissernet.org/instructions/instruction/citation-in-the-thesis-recommendations-on-the-formulation.htm)
 * [JabRef](http://www.jabref.org/)
@@ -76,7 +76,7 @@ eps->pdf](http://www.ctan.org/tex-archive/support/epstopdf/?action=/tex-archive/
 * [Центр по работе с библиографией](http://academics.hse.ru/bibliography/)
 Высшей школы экономики.
 
-## Презентации
+# Презентации
 * [Beamer Theme Matrix](http://www.hartwork.org/beamer-theme-matrix/) -
 «Матрица тем» пакета Beamer.
 * [LaTeX: More Than Just Academic Papers and
@@ -85,7 +85,7 @@ Theses](http://www.overleaf.com/articles/latex-more-than-just-academic-papers-an
 * [Beamer в примерах](http://www.tug.org/pracjourn/2005-4/mertz/mertz.pdf).
 * [Конспект по beamer](http://en.wikibooks.org/wiki/LaTeX/Presentations).
 
-## Прочие репозитории с полезными примерами
+# Прочие репозитории с полезными примерами
 * [Стиль LaTeX для расчётно-пояснительной записки к курсовым и дипломным
 работам (ГОСТ 7.32–2001)](https://github.com/latex-g7-32/latex-g7-32)
 * [Класс TeX для оформления диссертации по требованиям ВАКа
@@ -108,7 +108,7 @@ Markdown](https://github.com/tompollard/phd_thesis_markdown).
 * [A template for creating a PhD thesis in markdown +
 pandoc](https://github.com/chiakaivalya/thesis-markdown-pandoc).
 
-## Подборка ссылок про важность применения систем контроля версий
+# Подборка ссылок про важность применения систем контроля версий
 * [Why Use a Version Control
 System?](http://www.git-tower.com/learn/git/ebook/mac/basics/why-use-version-control)
 * [Why use version control systems for writing a
@@ -139,3 +139,4 @@ tex-файлами.
 в соответствии с ГОСТом и типографскими правилами)
 * Описание [минимального примера для задания
 вопроса](https://dxdy.ru/post1315772.html#p1315772), связанного с LaTeX.
+* [Псевдокод в Latex на algorithmicx с русским языком](http://blog.harrix.org/article/711).
