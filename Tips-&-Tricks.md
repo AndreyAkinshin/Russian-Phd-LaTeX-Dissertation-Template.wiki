@@ -23,6 +23,8 @@
 
 **Synopsis/setup.tex**:
 ```
+% tozreflabel: по-умолчанию включено, отключаем импорт внешних меток в zref
+% toltxlabel: включаем импорт внешних меток в формат LATEX.
 \zxrsetup{tozreflabel=false, toltxlabel=true, verbose}
 \zexternaldocument*{dissertation}
 ```
