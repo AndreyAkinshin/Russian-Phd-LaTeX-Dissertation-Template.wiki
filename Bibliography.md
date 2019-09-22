@@ -6,7 +6,7 @@
   * [`biblatex` + `biblatex-gost` + biber](#biblatex--biblatex-gost--biber)
   * [Встроенная + `gost` + bibtex](#Встроенная--gost--bibtex)
     * [ugost2008mod.bst](#ugost2008modbst)
-  * [О строгости соответствия ГОСТ](#О-строгости-соответствия-ГОСТ)
+  * [О строгости соответствия ГОСТ](https://github.com/AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template/wiki/Bibliography#%D0%9E-%D1%81%D1%82%D1%80%D0%BE%D0%B3%D0%BE%D1%81%D1%82%D0%B8-%D1%81%D0%BE%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%B8%D1%8F-%D0%93%D0%9E%D0%A1%D0%A2)
 * [Дополнительная информация](#Дополнительная-информация)
 * [В случае проблем](#%D0%92-%D1%81%D0%BB%D1%83%D1%87%D0%B0%D0%B5-%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC)
 * [Черновик draft.tex](#Черновик-drafttex)
