@@ -22,7 +22,6 @@ make?](http://tex.stackexchange.com/questions/139873/what-are-the-most-common-mi
 mode?](http://tex.stackexchange.com/q/510)
 
 # Аспирантура и защита
-* [Я аспирант — сайт для аспирантов](http://yaaspirant.ru/)
 * Нормативные документы и формы документов для подачи диссертации (формы, образцы, перечни журналов и т.п.)
   * ВАК: [нормативно-справочная информация](http://arhvak.minobrnauki.gov.ru/web/guest/7)
   * МГУ: [полный перечень документов на сайте Истина](https://istina.msu.ru/dissertation_councils/by_organization/214524/documents/) и [на сайте "Диссертационные советы" МГУ](https://www.msu.ru/science/dis-sov1.html).
