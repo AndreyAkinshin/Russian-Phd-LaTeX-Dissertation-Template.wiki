@@ -5,28 +5,40 @@
 * [TeX в ЯрГУ](http://www.tex.uniyar.ac.ru/soft.html)
 * [Документы и презентации в LaTeX](http://www.coursera.org/learn/latex) —
 онлайн курс обучения основам LaTeX на русском языке на платформе Coursera.
-* [FAQ по LaTeX](http://blog.harrix.org/article/669).
-## Литература
-* [LaTeX vs. MiKTeX: The levels of TeX](http://www.tug.org/levels.html)
-* [Не очень краткое введение в LaTeX
-2e](http://www.ccas.ru/voron/download/books/tex/oetiker99latex.pdf)
-* [Справочник по командам LaTeX
-2e](http://grammarware.net/text/syutkin/TextInLaTeX.pdf)
-* [Набор математических формул в LaTeX
-2e](http://grammarware.net/text/syutkin/MathInLaTeX.pdf)
-* [Памятка полному новичку системы LaTeX](http://kostyrka.ru/blog/archives/837)
-* [What are the most common mistakes that beginners of (La)TeX and Friends
-make?](http://tex.stackexchange.com/questions/139873/what-are-the-most-common-mistakes-that-beginners-of-latex-and-friends-make)
-* [Why is \\[ … \\] preferable to $$ … $$?](http://tex.stackexchange.com/q/503)
-* [Are \\( and \\) preferable to dollar signs for math
-mode?](http://tex.stackexchange.com/q/510)
+
+## Редакторы
+* [TeXstudio](http://texstudio.sourceforge.net/)
+* [Русский словарь для
+TeXstudio](http://extensions.openoffice.org/en/project/dict_ru_RU_yo) —
+распакуйте файлы .dic и .aff из архива в любую папку, выбранную в настройках
+TeXstudio в закладке «General», пункт «Spelling Dictionary Directories», далее
+выберите ниже язык по умолчанию «russian_english».
+
+## Утилиты
+* [Утилита make](http://gnuwin32.sourceforge.net/packages/make.htm) для Windows
+(выполняет команды из файлов Makefile)
+* [Online-конвертер latex->rtf](http://www.sciweavers.org/convert-latex-to-rtf)
+* [Online-конвертер изображений в eps](http://www.converthub.com/)
+* [Online LaTeX Table Generator](http://www.tablesgenerator.com/latex_tables)
+* [Online LaTeX Formatter](https://c.albert-thompson.com/latex-pretty/)
+* [Online LaTeX equation editor](https://www.codecogs.com/latex/eqneditor.php?lang=en-en)
+* [LaTeX Cloud Compiler](https://latexonline.cc/)
+* [Конвертер tiff->ps](http://www.libtiff.org/)
+* [Конвертер jpeg->ps](http://www.pdflib.com/)
+* [Конвертер
+eps->pdf](http://www.ctan.org/tex-archive/support/epstopdf/?action=/tex-archive/support/)
+* [Конвертер tex->html](http://hutchinson.belmont.ma.us/tth/)
+* [Конвертер latex->rtf](http://sourceforge.net/projects/latex2rtf/)
+* [Конвертер OpenOffice->latex](http://writer2latex.sourceforge.net/)
+* [Pandoc, конвертер множества форматов](http://pandoc.org/releases.html)
+
 
 # Аспирантура и защита
 * Нормативные документы и формы документов для подачи диссертации (формы, образцы, перечни журналов и т.п.)
   * ВАК: [нормативно-справочная информация](http://arhvak.minobrnauki.gov.ru/web/guest/7)
   * МГУ: [полный перечень документов на сайте Истина](https://istina.msu.ru/dissertation_councils/by_organization/214524/documents/) и [на сайте "Диссертационные советы" МГУ](https://www.msu.ru/science/dis-sov1.html).
   * СПбГУ: [на странице "Диссертационные советы" СПбГУ](https://disser.spbu.ru/dissertatsionnye-sovety-spbgu/normativnye-dokumenty.html) и на странице [на странице "Документы для представления диссертации к защите"](https://disser.spbu.ru/dissertatsionnye-sovety-spbgu/dokumenty-dlya-predstavleniya-dissertatsii-k-zashchite.html). Раздел ["Документы"](https://spbu.ru/openuniversity/documents) открытого университета.
-* Положения о присужждении ученых степеней
+* Положения о присуждении ученых степеней
   * [Положение о присуждении ученых степеней](http://www.consultant.ru/document/cons_doc_LAW_152458/) (с сайта
 КонсультантПлюс)
   * [Положение о присуждении ученых степеней лицам, использующим в своих работах
@@ -46,31 +58,29 @@ mode?](http://tex.stackexchange.com/q/510)
 C5 приближенно к отечественным
 стандартам
 
-# Редакторы
-* [TeXstudio](http://texstudio.sourceforge.net/)
-* [Русский словарь для
-TeXstudio](http://extensions.openoffice.org/en/project/dict_ru_RU_yo) —
-распакуйте файлы .dic и .aff из архива в любую папку, выбранную в настройках
-TeXstudio в закладке «General», пункт «Spelling Dictionary Directories», далее
-выберите ниже язык по умолчанию «russian_english».
+# Полезная информация
+* [LaTeX vs. MiKTeX: The levels of TeX](http://www.tug.org/levels.html)
+* [Не очень краткое введение в LaTeX
+2e](http://www.ccas.ru/voron/download/books/tex/oetiker99latex.pdf)
+* [Справочник по командам LaTeX
+2e](http://grammarware.net/text/syutkin/TextInLaTeX.pdf)
+* [Набор математических формул в LaTeX
+2e](http://grammarware.net/text/syutkin/MathInLaTeX.pdf)
+* [Памятка полному новичку системы LaTeX](http://kostyrka.ru/blog/archives/837)
+* [What are the most common mistakes that beginners of (La)TeX and Friends
+make?](http://tex.stackexchange.com/questions/139873/what-are-the-most-common-mistakes-that-beginners-of-latex-and-friends-make)
+* [Why is \\[ … \\] preferable to $$ … $$?](http://tex.stackexchange.com/q/503)
+* [Are \\( and \\) preferable to dollar signs for math
+mode?](http://tex.stackexchange.com/q/510)
+* [Хаб на habr](https://habr.com/ru/hub/latex/), посвящённый статьям по использованию LaTeX
 
-# Утилиты
-* [Утилита make](http://gnuwin32.sourceforge.net/packages/make.htm) для Windows
-(выполняет команды из файлов Makefile)
-* [Online-конвертер latex->rtf](http://www.sciweavers.org/convert-latex-to-rtf)
-* [Online-конвертер изображений в eps](http://www.converthub.com/)
-* [Online LaTeX Table Generator](http://www.tablesgenerator.com/latex_tables)
-* [Online LaTeX Formatter](https://c.albert-thompson.com/latex-pretty/)
-* [Online LaTeX equation editor](https://www.codecogs.com/latex/eqneditor.php?lang=en-en)
-* [LaTeX Cloud Compiler](https://latexonline.cc/)
-* [Конвертер tiff->ps](http://www.libtiff.org/)
-* [Конвертер jpeg->ps](http://www.pdflib.com/)
-* [Конвертер
-eps->pdf](http://www.ctan.org/tex-archive/support/epstopdf/?action=/tex-archive/support/)
-* [Конвертер tex->html](http://hutchinson.belmont.ma.us/tth/)
-* [Конвертер latex->rtf](http://sourceforge.net/projects/latex2rtf/)
-* [Конвертер OpenOffice->latex](http://writer2latex.sourceforge.net/)
-* [Pandoc, конвертер множества форматов](http://pandoc.org/releases.html)
+## Подборка ссылок про важность применения систем контроля версий
+* [Why Use a Version Control
+System?](http://www.git-tower.com/learn/git/ebook/mac/basics/why-use-version-control)
+* [Why use version control systems for writing a
+paper](http://academia.stackexchange.com/questions/5277/why-use-version-control-systems-for-writing-a-paper/5286#5286)
+* [git + LaTeX
+workflow](http://stackoverflow.com/questions/6188780/git-latex-workflow)
 
 # Библиография
 * [Цитирование в диссертации: рекомендации по
@@ -119,15 +129,7 @@ Markdown](https://github.com/tompollard/phd_thesis_markdown).
 * [A template for creating a PhD thesis in markdown +
 pandoc](https://github.com/chiakaivalya/thesis-markdown-pandoc).
 
-# Подборка ссылок про важность применения систем контроля версий
-* [Why Use a Version Control
-System?](http://www.git-tower.com/learn/git/ebook/mac/basics/why-use-version-control)
-* [Why use version control systems for writing a
-paper](http://academia.stackexchange.com/questions/5277/why-use-version-control-systems-for-writing-a-paper/5286#5286)
-* [git + LaTeX
-workflow](http://stackoverflow.com/questions/6188780/git-latex-workflow)
-
-## Прочие полезные программы и ссылки
+# Прочие полезные программы и ссылки
 * [Docear](http://www.docear.org/) — бесплатный Reference Management Software,
 заточенный под научную деятельность — в основном написание курсовых,
 диссертационных и прочих научных работ. Комбинирует процесс накопления списка
@@ -150,4 +152,3 @@ tex-файлами.
 в соответствии с ГОСТом и типографскими правилами)
 * Описание [минимального примера для задания
 вопроса](https://dxdy.ru/post1315772.html#p1315772), связанного с LaTeX.
-* [Псевдокод в Latex на algorithmicx с русским языком](http://blog.harrix.org/article/711).
