@@ -53,3 +53,41 @@
 ```tex
 \RequirePackage{etex}
 ```
+
+
+## Конфликт `polyglossia` и `tikz/pgf (pgfplots)`. Массивы в TeX
+
+Если вы захотите воспользоваться массивами из `tikz/pgf` с элементами отличными от чисел, то придётся использовать синтаксис с `"`, поскольку `tikz` другого не предполагает:
+```tex
+\def\mycolors{{"blue", "cyan"}}
+...
+\pgfmathsetmacro{\rectcolor}{\mycolors[1]}    % вызов \rectcolor равен cyan
+```
+В тоже время символ `"` является управляющим символом (escape character) в `polyglossia`. Поэтому их совместное использование приводит к ошибке:
+```
+Package PGF Math Error: Unknown function `cyan' (in '{"blue", "cyan"}[1]').
+```
+Для решения этой проблемы можно добавить функции создания массива и получения элемента из массива с помощью `xparse` и `clist` из `l3kernel` [Решение с SO](https://tex.stackexchange.com/questions/412677/):
+```tex
+\usepackage{xparse}
+
+\ExplSyntaxOn
+% Создание массива \setarray{name}{item1, item2, item3} 
+\NewDocumentCommand{\setarray}{mm}
+{
+    \clist_clear_new:c { l_jens_#1_array_clist }
+    \clist_set:cn { l_jens_#1_array_clist } { #2 }
+}
+
+% Получение значения из массива \getarrayitem{name}{1}
+% Индексация массивов с 1
+\NewExpandableDocumentCommand{\getarrayitem}{mm}
+{
+    \clist_item:cn { l_jens_#1_array_clist } { #2 }
+}
+\ExplSyntaxOff
+
+% Пример
+\setarray{colors}{blue, cyan}
+\fill[color=\getarrayitem{colors}{2}] (0, 0) rectangle (1, 1);
+```
