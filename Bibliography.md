@@ -6,11 +6,10 @@
   * [`biblatex` + `biblatex-gost` + biber](#biblatex--biblatex-gost--biber)
   * [Встроенная + `gost` + bibtex](#Встроенная--gost--bibtex)
     * [ugost2008mod.bst](#ugost2008modbst)
-  * [О строгости соответствия ГОСТ](https://github.com/AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template/wiki/Bibliography#%D0%9E-%D1%81%D1%82%D1%80%D0%BE%D0%B3%D0%BE%D1%81%D1%82%D0%B8-%D1%81%D0%BE%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%B8%D1%8F-%D0%93%D0%9E%D0%A1%D0%A2)
+  * [О строгости соответствия ГОСТ](#%D0%9E-%D1%81%D1%82%D1%80%D0%BE%D0%B3%D0%BE%D1%81%D1%82%D0%B8-%D1%81%D0%BE%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%B8%D1%8F-%D0%93%D0%9E%D0%A1%D0%A2)
 * [Дополнительная информация](#Дополнительная-информация)
 * [В случае проблем](#%D0%92-%D1%81%D0%BB%D1%83%D1%87%D0%B0%D0%B5-%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC)
-* [Черновик draft.tex](#Черновик-drafttex)
-
+* [Режим черновика](#Режим-черновика)
 
 ## Общие замечания
 * Данный шаблон рассчитан на поддержку работы двух реализаций
@@ -26,6 +25,14 @@
 * Также лучше всегда указывать язык BibTeX-записи (например, *language =
 {russian}* или *language = {english}*). Запись языков всегда должна вестись
 строчными (маленькими) буквами.
+* Параметр *langid* заполнять не нужно -- он копируется из параметра *language*.
+* Для пометки базы своей статьи (ВАК, Scopus, Web of Science), можно использовать *addendum = {(ВАК, Scopus, Web of Science)}*.
+* Для автоматического подсчёта публикаций требуется добавить поля:
+  * *authorvak = {true}* если публикация индексирована ВАК,
+  * *authorscopus = {true}* если публикация индексирована Scopus,
+  * *authorwos = {true}* если публикация индексирована Web of Science,
+  * *authorconf = {true}* для докладов конференций,
+  * *authorother = {true}* для других публикаций.
 * Для оптимального оформления списка литературы стоит убедиться, что исходный
 *.bib файл заполнен правильным образом.
 Примеры заполнения записей и результаты применения к ним основных стилей
@@ -36,10 +43,8 @@
 
 ## Назначение и размещение файлов с библиографией
 Файлы с библиографией расположены в папке [biblio/](https://github.com/AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template/tree/master/biblio):
-* работы автора в ваковских журналах — [authorpapersVAK.bib](https://github.com/AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template/blob/master/biblio/authorpapersVAK.bib);
-* работы автора в неваковских журналах — [authorpapers.bib](https://github.com/AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template/blob/master/biblio/authorpapers.bib);
-* работы автора тезисы на конференциях — [authorconferences.bib](https://github.com/AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template/blob/master/biblio/authorconferences.bib);
-* чужие работы, на которые автор ссылается — [othercites.bib](https://github.com/AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template/blob/master/biblio/othercites.bib).
+* работы автора — [author.bib](https://github.com/AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template/blob/master/biblio/author.bib);
+* чужие работы, на которые автор ссылается — [external.bib](https://github.com/AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template/blob/master/biblio/external.bib).
 
 Кроме того, в этой же папке находится файл для автоматической проверки
 библиографической информации на возможные дубликаты —
@@ -83,7 +88,7 @@ BibTeX-стиль, который бы ему полностью соответ�
 точного соответствия ГОСТ-у, лишь всё было оформлено красиво и однообразно.
 Если utf8gost71u.bst вас не устраивает, то вы можете выбрать любой другой стиль
 (из папки [BibTeX-Styles](https://github.com/AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template/tree/master/BibTeX-Styles) или найденный в интернете). В файле
-biblio.bib аккуратно приведена вся библиография из ГОСТ Р 7.0.11–2011 и примеры
+biblio.bib аккуратно приведена вся библиография из ГОСТ Р 7.0.11–2011 и примеры
 всех типов документов на английском, так что вы можете попробовать все
 интересующие вас стили и увидеть, как каждый из них форматирует библиографию.
 * В стилевых файлов русских ГОСТ-ов многие типы документов (например,
@@ -148,7 +153,7 @@ biblio.bib аккуратно приведена вся библиография
   в этой части, и такой вид списка литературы может быть воспринят как
   следствие ошибки.
 
-  В этом случае можно понизить строгость ГОСТ, закомментировать [следующие
+  В этом случае на свой страх и риск можно понизить строгость ГОСТ, закомментировать [следующие
   строки](https://github.com/AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template/blob/master/biblio/biblatex.tex#L20-L22)
   файла `biblio/biblatex.tex`:
 
@@ -158,7 +163,7 @@ biblio.bib аккуратно приведена вся библиография
   \renewcommand*{\revsdnamepunct}{\addcomma}}{}
   ```
 
-  В этом случае список литературы будет выглядеть так: 
+  Список литературы теперь будет выглядеть так: 
 
   > Лермонтов М. Ю. Собрание сочинений: в 4 т. –– М. : Терра-Кн. клуб, 2009. –– 4 т.
 
@@ -209,9 +214,13 @@ defernumbers=true,
 ```
 рискуя при этом получить иные проблемы с нумерацией списка литературы.
 
-## Черновик draft.tex
+## Режим черновика
 
-Упрощённая версия шаблона, сделанная для уменьшения времени
-промежуточной сборки (например, для проверки вёрстки формул),
-находится в файлах `draft.tex` и всегда
-использует более функциональный движок библиографии `biber`.
+При сборке в режиме черновика нумерация работ может быть неверной (для ускорения сборки).
+Для правильной сортировки работ требуется:
+
+* откомментировать строку `defernumbers=true,` в файле
+[biblio/biblatex.tex](https://github.com/AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template/blob/master/biblio/biblatex.tex),
+* в файле [common/characteristic.tex](https://github.com/AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template/blob/master/common/characteristic.tex) вынести строку
+  `\printbibliography[heading=nobibheading,section=0,env=countexternal,keyword=biblioexternal]`
+  за пределы условного оператора.
