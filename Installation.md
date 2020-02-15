@@ -371,6 +371,12 @@ Tool](http://wiki.languagetool.org/checking-la-tex-with-languagetool) (есть
 не сложно понять, есть смысл использовать синоним, может быть написать «этот,
 который» или так и оставить. Подобных простых проверок —
 [сотни](https://github.com/languagetool-org/languagetool/blob/master/languagetool-language-modules/ru/src/main/resources/org/languagetool/rules/ru/grammar.xml).
+* Для сборки документа в редакторе [Atom](https://atom.io/) необходимо установить
+компилятор [Latex](https://atom.io/packages/latex). В первой строке настройки данного пакета необходимо прописать
+`latexmk -pdf -pdflatex="xelatex %O %S" %.tex`. Так же для комфортного редактирования рекомендуется установить следующие пакеты:
+ [language-latex](https://atom.io/packages/language-latex), [pdf-view](https://atom.io/packages/pdf-view),
+ [latex-autocomplete](https://atom.io/packages/latex-autocomplete), [autocomplete-latex-cite](https://atom.io/packages/autocomplete-latex-cite),
+ [spell-check](https://atom.io/packages/spell-check).
 
 ### Форматирование исходного кода
 Программа [`latexindent`](https://www.ctan.org/pkg/latexindent) позволяет
