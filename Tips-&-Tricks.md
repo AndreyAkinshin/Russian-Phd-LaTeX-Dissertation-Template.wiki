@@ -91,3 +91,15 @@ Package PGF Math Error: Unknown function `cyan' (in '{"blue", "cyan"}[1]').
 \setarray{colors}{blue, cyan}
 \fill[color=\getarrayitem{colors}{2}] (0, 0) rectangle (1, 1);
 ```
+
+# Добавить пробел между номером рисунка и буквой (литерой) подрисунка
+
+В разделе **Подписи подрисунков** файла `styles.tex` надо добавить тильду.
+
+Было:
+
+```\renewcommand\thesubfigure{\asbuk{subfigure}} % нумерация подрисунков```
+
+Стало:
+
+```\renewcommand\thesubfigure{~\asbuk{subfigure}} % нумерация подрисунков```
