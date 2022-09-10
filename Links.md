@@ -128,6 +128,7 @@ University Engineering Department.
 Markdown](https://github.com/tompollard/phd_thesis_markdown).
 * [A template for creating a PhD thesis in markdown +
 pandoc](https://github.com/chiakaivalya/thesis-markdown-pandoc).
+* [Шаблон для оформления ВКР бакалавра или магистерской диссертации в XeLaTeX](https://github.com/KernelA/xelatex-gost-bac)
 
 # Прочие полезные программы и ссылки
 * [Docear](http://www.docear.org/) — бесплатный Reference Management Software,
